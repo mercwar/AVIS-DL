@@ -1,0 +1,30 @@
+{
+    "method": "add",
+    "ref": {
+        "type": "AVIS-REF",
+        "aidl_file": "",
+        "projectName": "Mercwar AVIS Workspace",
+        "windowRole": "AVIS Header/Body Build Engine",
+        "targetStack": "Vanilla JS / HTML5 / JSON",
+        "directories": "/VERSION 1/, /VERSION 2/, /VERSION 3/, /dl/, /SYMBOLIC/, /GEMINI/"
+    },
+    "file": {
+        "title": "Tutorial"
+    },
+    "owner": {
+        "system_id": "tutorial",
+        "team": "Joe Tron",
+        "contact_email": "mercwar01@gmail.com"
+    },
+    "id": "GUID{TUTORIAL}",
+    "lifecycle": {
+        "version": "v1.0.0"
+    },
+    "usage": {
+        "notes": ""
+    },
+    "home": {
+        "payload_content": "[Externalized to companion SOURCE file asset]"
+    },
+    "modified": "2026-12-03T06:59:47+00:00"
+}
