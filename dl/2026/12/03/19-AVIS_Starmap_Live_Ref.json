@@ -1,0 +1,27 @@
+{
+    "method": "add",
+    "form_id": "REF-form",
+    "file": {
+        "title": "AVIS_Starmap_Live_Ref"
+    },
+    "owner": {
+        "id": "mercwar",
+        "email": "mercwar01@hotmail.com"
+    },
+    "tracking": {
+        "uuid": "550e8400-e29b-41d4-a716-446655440000",
+        "version": "v1.0.0"
+    },
+    "home": {
+        "payload_content": "[created_compaion_file]"
+    },
+    "ref": {
+        "type": "AVIS-REF",
+        "aidl_file": "https://githubusercontent.com",
+        "projectName": "Mercwar AVIS Datalake Starmap",
+        "windowRole": "Full-Stack Web Module Forge",
+        "targetStack": "PHP 8.5 / Vanilla JS / HTML5 / CSS3 / JSON",
+        "directories": "/forms/, /sections/, /dl/, /VERSION 1/, /SYMBOLIC/, /GEMINI/"
+    },
+    "modified": "2026-12-03T03:00:10-05:00"
+}
