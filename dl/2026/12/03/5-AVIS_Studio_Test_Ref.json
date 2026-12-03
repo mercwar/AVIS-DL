@@ -1,0 +1,27 @@
+{
+    "method": "add",
+    "file": {
+        "title": "AVIS_Studio_Test_Ref"
+    },
+    "owner": {
+        "id": "mercwar",
+        "email": "mercwar01@hotmail.com"
+    },
+    "tracking": {
+        "uuid": "550e8400-e29b-41d4-a716-446655440000",
+        "version": "v1.0.0"
+    },
+    "home": {
+        "alpha": "json",
+        "payload_content": "/* AIFVS-HEADER @id: NODE-FETCH-002 @path: /dl/nodeFetch.js @version: 1.0.0 @deps: [CORE-LOOP-001] @exports: loadDatalakeNode(nodeId) -> Promise @schema: {} */"
+    },
+    "ref": {
+        "type": "AVIS-REF",
+        "aidl_file": "https://githubusercontent.com",
+        "projectName": "Mercwar AVIS Workspace",
+        "windowRole": "AVIS Header/Body Build Engine",
+        "targetStack": "Vanilla JS / HTML5 / JSON",
+        "directories": "/VERSION 1/, /VERSION 2/, /VERSION 3/, /dl/, /SYMBOLIC/, /GEMINI/"
+    },
+    "modified": "2026-12-03T02:25:20-05:00"
+}
