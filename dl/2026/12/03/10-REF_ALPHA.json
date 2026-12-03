@@ -1,0 +1,27 @@
+{
+    "method": "add",
+    "form_id": "REF-form",
+    "file": {
+        "title": "REF_ALPHA"
+    },
+    "owner": {
+        "id": "mercwar",
+        "email": "mercwar01@hotmail.com"
+    },
+    "tracking": {
+        "uuid": "550e8400-e29b-41d4-a716-446655440000",
+        "version": "v1.0.0"
+    },
+    "home": {
+        "payload_content": "[created_compaion_file]"
+    },
+    "ref": {
+        "type": "AVIS-REF",
+        "aidl_file": "https://githubusercontent.com",
+        "projectName": "RRU Core",
+        "windowRole": "CLI ^& Automation Script Forge",
+        "targetStack": "C / Batch / JSON",
+        "directories": "/dl/, /SYMBOLIC/"
+    },
+    "modified": "2026-12-03T02:48:07-05:00"
+}
