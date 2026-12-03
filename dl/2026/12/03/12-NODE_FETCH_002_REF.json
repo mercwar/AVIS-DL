@@ -1,0 +1,27 @@
+{
+    "method": "add",
+    "form_id": "REF-form",
+    "file": {
+        "title": "NODE_FETCH_002_REF"
+    },
+    "owner": {
+        "id": "mercwar",
+        "email": "mercwar01@hotmail.com"
+    },
+    "tracking": {
+        "uuid": "550e8400-e29b-41d4-a716-446655440000",
+        "version": "v1.0.0"
+    },
+    "home": {
+        "payload_content": "[created_compaion_file]"
+    },
+    "ref": {
+        "type": "AVIS-REF",
+        "aidl_file": "https://githubusercontent.com",
+        "projectName": "Mercwar AVIS Workspace",
+        "windowRole": "AVIS Header/Body Build Engine",
+        "targetStack": "Vanilla JS / HTML5 / JSON",
+        "directories": "/VERSION 1/, /VERSION 2/, /VERSION 3/, /dl/, /SYMBOLIC/, /GEMINI/"
+    },
+    "modified": "2026-12-03T02:48:26-05:00"
+}
